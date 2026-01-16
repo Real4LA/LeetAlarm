@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetCode Reminder</title>
+    <link rel="stylesheet" href="reminder.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="icon-wrapper">
+            <img src="icons/logo.png" alt="LeetCode" class="logo">
+        </div>
+        <h1>Time to Code!</h1>
+        <p class="subtitle">You haven't solved your daily problem yet.</p>
+
+        <div class="problem-card">
+            <span class="badge">Daily Challenge</span>
+            <a id="problem-link" href="#" target="_blank" style="text-decoration: none;">
+                <h2 id="problem-title">Loading...</h2>
+            </a>
+        </div>
+
+        <div id="actions-default">
+            <button id="solve-btn" class="primary-btn">Solve Now</button>
+            <button id="snooze-btn" class="secondary-btn">Snooze</button>
+        </div>
+
+        <div id="actions-snooze" style="display: none;">
+            <p class="instruction">Type exactly:</p>
+            <p class="quote">"I promise I will solve my daily problem"</p>
+            <input type="text" id="snooze-input" placeholder="Type here...">
+            <button id="confirm-snooze-btn" class="primary-btn" disabled>Confirm Snooze</button>
+            <button id="cancel-snooze-btn" class="secondary-btn">Back</button>
+        </div>
+    </div>
+    <script src="reminder.js"></script>
+</body>
+
+</html>
